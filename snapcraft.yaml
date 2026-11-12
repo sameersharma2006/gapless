@@ -1,5 +1,5 @@
 name: g4music
-base: core24
+base: core26
 adopt-info: gapless
 grade: stable
 confinement: strict
